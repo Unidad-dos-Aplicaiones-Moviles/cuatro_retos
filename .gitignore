@@ -48,4 +48,3 @@ app.*.map.json
 .widget_preview/
 
 # Claves de las APIs (no se suben a GitHub)
-claves.json
